@@ -8,3 +8,4 @@ brew "fzf" # Fuzzy finder
 brew "ripgrep" # Search tool
 brew "jq" # JSON processor
 brew "starship" # Starship prompt
+brew "neovim" # Neovim

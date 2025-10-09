@@ -68,7 +68,6 @@ done
 setopt AUTO_CD                     # Automatically change directory when typing `dirname`
 setopt AUTO_PUSHD                  # Push old dir to directory stack on `cd`
 setopt PUSHD_IGNORE_DUPS           # Don’t store duplicates in pushd stack
-setopt CORRECT                     # Spell correction for commands
 setopt EXTENDED_GLOB               # Extended globbing for filename matching
 setopt NO_CASE_GLOB                # Case-insensitive globbing
 
@@ -77,3 +76,16 @@ setopt NO_CASE_GLOB                # Case-insensitive globbing
 # ----------------------------------------
 
 [[ -f "$DOTFILES_PATH/zstyle.zsh" ]] && source "$DOTFILES_PATH/zstyle.zsh"
+
+# Added by Windsurf
+export PATH="/Users/kartalam/.codeium/windsurf/bin:$PATH"
+
+# pnpm
+export PNPM_HOME="/Users/kartalam/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
+
+[[ "$TERM_PROGRAM" == "kiro" ]] && . "$(kiro --locate-shell-integration-path zsh)"

@@ -1,1 +1,2 @@
 alias search="rg"
+

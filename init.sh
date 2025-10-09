@@ -39,3 +39,13 @@ fi
 echo "Running the project..."
 cargo run
 
+source $HOME/.zprofile
+echo "Sourced $HOME/.zprofile to apply changes immediately"
+
+source $HOME/.zshrc
+echo "Sourced $HOME/.zshrc to apply changes immediately"
+
+# Step 4: Final message
+echo "Initialization complete. DOTFILES_PATH is set and Rust project is running."
+
+

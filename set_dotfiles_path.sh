@@ -56,3 +56,7 @@ chmod 644 "$ENV_FILE"
 echo "Updated $ENV_FILE with DOTFILES_PATH=$DOTFILES_DIR"
 echo "DOTFILES_PATH is now set for current and future shell sessions"
 
+source "$ENV_FILE"
+echo "Sourced $ENV_FILE to apply changes immediately"
+
+
